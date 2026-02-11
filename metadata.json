@@ -1,0 +1,7 @@
+{
+  "name": "Bhawna Boutique - Elegant Ladies Tailoring",
+  "description": "A premium ladies boutique and tailoring service in Ludhiana, Punjab, featuring AI-powered style assistance and interactive measurement guides.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
