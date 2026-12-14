@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aadipandit.github.io/bhawna-ladies-botique/sitemap.xml
